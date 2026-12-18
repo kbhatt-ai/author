@@ -1,0 +1,4 @@
+node_modules/
+data/subscribers.json
+data/*.tmp
+.DS_Store
